@@ -64,6 +64,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-is-accepted-by-ieee-transactions-on-mobile-computing",
           title: 'Our paper is accepted by IEEE Transactions on Mobile Computing.',
           description: "",
+          section: "News",},{id: "news-our-paper-is-accepted-by-2026-ieee-international-conference-on-intelligent-systems-and-interdisciplinary-applications-ieee-isaia-2026-and-is-awarded-the-best-poster",
+          title: 'Our paper is accepted by 2026 IEEE International Conference on Intelligent Systems and...',
+          description: "",
           section: "News",},{
         id: 'social-acm',
         title: 'ACM DL',

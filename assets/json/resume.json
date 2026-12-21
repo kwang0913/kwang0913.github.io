@@ -6,10 +6,12 @@
       "url": "https://ece.rutgers.edu/",
       "startDate": "2021.9",
       "endDate": "Current",
-      "summary": "Design efficient and effective ISAC MIMO OTFS system.",
+      "summary": "Machine learning and statistical signal processing for wireless systems.",
       "highlights": [
-        "ISAC MIMO OTFS radar and communication system design appears in top-tier conferences, journals, and patents.",
-        "Collaborated in designing learning-based WiFi-sensing algorithms using off-the-shelf devices with publication in conferences and journals."
+        "Generative control of programmable wireless surfaces (2026–present): a conditional flow-matching policy with a physics-informed objective scales time-modulated intelligent reflecting surface control to 6,400 elements, with over 150× faster training-loss convergence than state-of-the-art baselines.",
+        "Low-overhead MIMO-OTFS channel estimation (2025–present): a time-frequency pilot design whose overhead does not grow with the number of antennas; published in IEEE TWC, EUSIPCO and Asilomar, with a patent application.",
+        "OTFS virtual arrays for integrated sensing and communication (2023–2025): the first OTFS virtual-array ISAC design, raising sensing resolution beyond the physical array at minimal communication-rate cost; published in IEEE JSAC, ICASSP, JC&S and CAMSAP, with a PCT patent application.",
+        "Conformal prediction for Wi-Fi sensing under domain shift (2021–2022): published at ACM SenSys and extended in IEEE TMC."
       ]
     },
     {
@@ -18,7 +20,7 @@
       "url": "https://ece.rutgers.edu/",
       "startDate": "2021.9",
       "endDate": "Current",
-      "summary": "Teaching Probability Theory and Cryptograph."
+      "summary": "Lectured and led recitations for Introduction to Probability; supported Information Security and Cryptography."
     }
   ],
   "education": [
@@ -60,6 +62,12 @@
     }
   ],
   "awards": [
+    {
+      "title": "Best Poster Award",
+      "date": "2026-10",
+      "awarder": "IEEE ISAIA 2026",
+      "url": "https://www.ieeeisaia.com/student-awards"
+    },
     {
       "title": "ECE Development and Research Excellence Award",
       "date": "2025-05",

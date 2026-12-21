@@ -9,7 +9,8 @@
   eprint={2610.12773},
   archivePrefix={arXiv},
   primaryClass={eess.SP},
-  arxiv={2610.12773}}
+  arxiv={2610.12773},
+  abstract={Time-modulated intelligent reflecting surfaces (TM-IRS) achieve directional modulation by switching their elements on and off at designed instants and durations, so that an undistorted signal reaches the intended user while appearing scrambled elsewhere. We propose a Flow Matching (FM)-based generative framework that designs these parameters for strong scrambling and reliable reception simultaneously. For orthogonal frequency-division multiplexing (OFDM) signals, we introduce a physics-informed reward that maximizes the time-modulation harmonic energy radiated in the null space of the legitimate-user response, subject to a minimum per-subcarrier signal-to-interference-plus-noise ratio (SINR), without requiring knowledge of adversary directions. Unlike prior generative flow network (GFlowNet) approaches, which assign discretized parameters sequentially, the FM model generates complete continuous configurations jointly, decoupling the generation depth from the number of elements and accelerating training. It also learns a distribution over configurations that can be resampled to vary the scrambling pattern. Numerical results show that, compared with a GFlowNet baseline, the proposed approach reduces the time to training loss near-saturation by 99.4\% on average for 3×3 to 12×12 surfaces, attains higher final rewards, scales to 80×80, and confines the low-symbol-error region more tightly around the legitimate user.}}
 
 @article{wang2025lowoverheadchannelestimation,
   abbr={TWC},
@@ -23,7 +24,8 @@
   keywords={Doppler effect;Channel estimation;Interference;Delays;Timing;Arrays;Estimation;MIMO;Antennas;Complexity theory;MIMO-OTFS;fractional Doppler;time-frequency domain;pilot-aided channel estimation;interference analysis},
   doi={10.1109/TWC.2026.3750754},
   selected={true},
-  code={https://github.com/kwang0913/Code_OTFS_ChannelEstimation_Modular}}
+  code={https://github.com/kwang0913/Code_OTFS_ChannelEstimation_Modular},
+  abstract={Pilot-aided channel estimation for multiple-input multiple-output (MIMO) orthogonal time frequency space (OTFS) systems primarily relies on delay-Doppler (DD) embedded pilots whose guard regions must cover the unknown maximum delay-Doppler spread. Per-antenna guard regions increase overhead with the number of transmit antennas, whereas shared guard regions introduce pilot contamination. Fractional Doppler further spreads each path’s energy across Doppler bins, eroding DD sparsity and increasing estimation complexity. We show that the time-frequency (TF) domain offers a low-overhead, scalable framework for parametric channel estimation, i.e., estimating the angles of departure and arrival, delay, Doppler shift, and gain of each propagation path. We derive exact TF- and DD-domain input–output relationships under fractional Doppler. The TF expression splits into a desired component, whose form is identical for integer and fractional Doppler, plus an explicitly characterized interference term. The DD expression lacks this structure, which explains the higher complexity of DD-domain estimation. This structure enables a TF-domain pilot design in which pilots occupy private TF bins on only a few transmit antennas: TF guard bins keep them orthogonal across antennas, and DD guard bins preserve DD data-symbol integrity. The resulting overhead is set by the number of pilots, independent of the number of transmit antennas and the delay-Doppler spread. A low-complexity coarse-to-fine estimator combines discrete Fourier transform (DFT)-based coarse estimation with dimensionality-reduced sparse recovery. Simulations show accurate estimates under integer and fractional Doppler, robustness to pilot contamination, and lower complexity than existing schemes, at a pilot overhead of 0.2–0.4\% versus 0.8–8.9\% for DD-domain designs.}}
 
 @article{Li2026Conformal,
   abbr={TMC},
@@ -37,7 +39,8 @@
   keywords={Activity recognition;Sensor systems;Human activity recognition;Aerospace and electronic systems;Antennas;Antennas and propagation;Central Processing Unit;Contacts;Wireless fidelity;Wireless LAN;Conformal prediction;deep learning;domain variations;WiFi sensing},
   doi={10.1109/TMC.2026.3676932},
   selected={true},
-  code={https://github.com/kwang0913/WiFiSensing_DomainShift}}
+  code={https://github.com/kwang0913/WiFiSensing_DomainShift},
+  abstract={With the extensive deployment of smart environments and IoT devices, WiFi sensing has proven its significant convenience and contact-free sensing capabilities in supporting a wide range of applications. However, designing a ubiquitous WiFi sensing system for diverse real-world scenarios presents a substantial dilemma, as the system performance deteriorates when the testing data diverges significantly from the training data due to domain variations. To address this dilemma, existing studies need extra efforts to develop new features or even retrain the original model under environmental variations. However, these approaches have not efficiently resolved the dilemma. In this study, we conduct a comprehensive study on the domain variation problem to make WiFi sensing robust and accurate in practical applications. Our definition of domains is comprehensive and includes environmental conditions, surrounding settings, user differences, user orientations, user’s positions relative to WiFi sensors, and user participation time frames. We design a novel conformal prediction framework that quantifies the conformity (i.e., similarity) between the testing and training WiFi samples, then labels the testing samples with the most probable class(es). Unlike traditional conformal prediction which relies on data from a single domain, we develop a new statistical (Type I) approach to assess the conformity of the testing WiFi samples to individual training domains and aggregate the outcomes. To further improve the framework’s generalization, we design a (Type II) fusion approach that utilizes the inter-relationships among domains for more accurate conformity quantification. Built upon these two methods, kernel density estimation-based and SVM-based methods are developed to compute the conformity scores for new testing samples to make conformal predictions. Extensive experiments, utilizing both self-collected and publicly available datasets show that our framework can improve prediction accuracies ranging from 20.1\% to 77.1\% in three of the most representative WiFi-based applications across six types of domain variations.}}
 
 @article{wang2025isacmimosystemsotfs,
   abbr={JSAC},
@@ -51,7 +54,8 @@
   keywords={Transmitting antennas;OFDM;Receiving antennas;MIMO;Symbols;Radar antennas;Integrated sensing and communication;Radar tracking;Radar;Complexity theory;OTFS;integrated sensing and communication;MIMO;virtual array;communication-sensing trade-off},
   doi={10.1109/JSAC.2025.3608761},
   selected={true},
-  code={https://github.com/kwang0913/Code_OTFS_RadarSensing_Modular}}
+  code={https://github.com/kwang0913/Code_OTFS_RadarSensing_Modular},
+  abstract={A novel Integrated Sensing-Communication (ISAC) system is proposed that can accommodate high mobility scenarios while making efficient use of bandwidth for both communication and sensing. The system comprises a monostatic multiple-input multiple-output (MIMO) radar that transmits orthogonal time frequency space (OTFS) waveforms. Bandwidth efficiency is achieved by making Doppler-delay (DD) domain bins available for shared use by the transmit antennas. For maximum communication rate, all DD-domain bins are used as shared, but in this case, the target resolution is limited by the aperture of the receive array. A low-complexity method is proposed for obtaining coarse estimates of the radar targets’ parameters in that case. A novel approach is also proposed to construct a virtual array (VA) for achieving a target resolution higher than that allowed by the receive array. The VA is formed by enforcing zeros on certain time-frequency (TF) domain bins, thereby creating private bins assigned to specific transmit antennas. The TF signals received on these private bins are orthogonal, enabling the synthesis of a VA. When combined with coarse target estimates, this approach provides high-accuracy target estimation. To preserve DD-domain information, the introduction of private TF bins requires reducing the number of DD-domain symbols, resulting in a trade-off between communication rate and sensing performance. However, even a small number of private bins is sufficient to achieve significant sensing gains with minimal communication rate loss.}}
 
 @patent{wang2025VAPatent,
   abbr={Patent},
@@ -61,7 +65,8 @@
   note={PCT Int. Pub. No. WO 2026/107176 A1 (PCT/US2025/055309)},
   month={may},
   year={2026},
-  selected={true}}
+  selected={true},
+  abstract={A radar-communication system using Orthogonal Time-Frequency Space (OTFS) waveforms is disclosed. The system includes a multiple-input multiple-output (MIMO) transceiver having transmit and receive chains coupled to multiple antennas, and processing circuitry configured to allocate, within a delay-Doppler grid and a corresponding time-frequency grid, a first set of bins as shared bins for concurrent communication and a second set of bins as private bins for sequential radar sensing. Signals received from the private bins are processed to generate a virtual array having an aperture exceeding that of the physical receive antennas, thereby enhancing sensing resolution with negligible loss of communication rate. The processing circuitry may employ time and frequency-shift operations including ISFFT/SFFT transforms. The disclosed approach enables efficient dual-function radar-communication (DFRC) operation by balancing sensing performance and communication throughput within a unified OTFS framework.}}
 
 @inproceedings{wang2025bistatic,
   abbr={Asilomar},
@@ -73,7 +78,8 @@
   number={},
   pages={13-17},
   keywords={Time-frequency analysis;Scalability;Transmitting antennas;Channel estimation;Symbols;Integrated sensing and communication;Doppler effect;Arrays;Signal resolution;Antenna arrays;ISAC;MIMO;OTFS;Channel Estimation;Embedded Pilots},
-  doi={10.1109/IEEECONF67917.2025.11443702}}
+  doi={10.1109/IEEECONF67917.2025.11443702},
+  abstract={Orthogonal Time Frequency Space (OTFS) modulation enables high-mobility Integrated Sensing and Communication (ISAC). We propose a scalable, low-overhead channel estimation method for MIMO-OTFS systems designed to accommodate fractional Doppler - a key challenge in OTFS systems, stemming from the finite resolution of the delay–Doppler (DD) grid. By utilizing pilots in antenna-exclusive private Time-Frequency (TF) bins, we obtain coarse estimates via low-complexity operations. Leveraging the orthogonality of these bins, the coarse estimates facilitate the construction of a low-dimensional dictionary for a Virtual Array (VA), initializing a sparse signal recovery (SSR) problem for high-resolution refinement. This approach incurs minimal overhead: for Nₚ pilots, only Nₚ Doppler-delay (DD) domain symbols are sacrificed per transmit antenna. Simulations demonstrate that accurate estimation is achievable with a small Nₚ, significantly outperforming conventional approaches.}}
 
 @inproceedings{wang2025varect,
   abbr={CAMSAP},
@@ -85,7 +91,8 @@
   number={},
   pages={196-200},
   keywords={Time-frequency analysis;Simulation;Wireless networks;Transmitting antennas;Interference;Receivers;Integrated sensing and communication;Robustness;Arrays;Signal resolution;OTFS;Integrated Communication and Sensing;MIMO;Virtual Array;Communication-Sensing Trade-Off},
-  doi={10.1109/CAMSAP66162.2025.11423937}}
+  doi={10.1109/CAMSAP66162.2025.11423937},
+  abstract={Integrated Sensing and Communication (ISAC) is a key paradigm for improving resource efficiency in wireless networks by merging sensing and communication functionalities. Orthogonal Time Frequency Space (OTFS) modulation exhibits robustness in the high-Doppler environments, which are common to future high-mobility applications. In this paper, we propose a novel ISAC-OTFS system based on a monostatic multiple-input multiple-output (MIMO) radar configuration, which enables a flexible trade-off between communication and sensing. This tradeoff is achieved by reserving a small subset of time–frequency (TF) domain resources as private for specific transmit antennas. Signals received on these private bins are used to form a virtual array (VA), thereby enhancing angle resolution. However, the introduction of private bins reduces the number of Doppler–delay (DD) domain bins available for data communication, establishing the fundamental trade-off between sensing performance and communication rate. Our design incorporates a non-ideal rectangular pulse shaping function at both the transmitter and receiver, and reformulates our previous work—originally based on ideal, bi-orthogonal pulses—to account for the interference introduced in this practical scenario. Simulation results validate that the proposed framework achieves high sensing performance comparable to systems using ideal pulses, with only a small impact on communication performance.}}
 
 @inproceedings{wang2025tfpilot,
   abbr={EUSIPCO},
@@ -97,7 +104,8 @@
   number={},
   pages={2017-2021},
   keywords={Time-frequency analysis;Transmitters;Scalability;Simulation;Channel estimation;Symbols;Signal processing;Integrated sensing and communication;Search problems;MIMO;OTFS;channel estimation;embedded pilots},
-  doi={10.23919/EUSIPCO63237.2025.11226277}}
+  doi={10.23919/EUSIPCO63237.2025.11226277},
+  abstract={The paper considers channel estimation for orthogonal time frequency space (OTFS) systems operating in high-frequency, high-mobility scenarios. Existing OTFS channel estimation approaches embed pilots within the OTFS burst in the Delay-Doppler (DD) domain, surrounded by large guard regions to prevent interference from neighboring DD domain symbols during channel propagation. This results in significant bandwidth overhead. In MIMO systems, the DD domain pilots and their guard regions must be non-overlapping across antennas, which constrains scalability. In this paper, we propose a novel channel estimation approach for MIMO OTFS systems that requires significantly less overhead as compared to existing methods. Our approach embeds pilots in the TF domain of certain antennas with guard bins in the TF and DD domains. The TF guard bins ensure that a pilot bin is used exclusively by its respective antenna, while the DD guard bins ensure that the enforcement of TF domain pilots and guard bins does not result in loss of DD domain information. Based on the symbols received on the pilot bins, the receiver can estimate the channel parameters by formulating and solving a sparse signal recovery problem based on the discretization of the target space. The problem complexity can be significantly reduced if the receiver has coarse estimates of the channel parameters, which help constrain the search space. Such estimates may be derived from past observations or provided by a transmitter equipped with integrated sensing and communication (ISAC) capabilities. The proposed approach dramatically reduces pilot overhead as compared to state-of-the-art existing methods (0.006\% versus 7\% for the same channel and system setup), and enables seamless scalability to large MIMO systems.}}
 
 @patent{wang2025CEPatent,
   abbr={Patent},
@@ -119,7 +127,8 @@
   number={},
   pages={1-5},
   keywords={Time-frequency analysis;OFDM;MIMO radar;Transmitting antennas;Bandwidth;Receivers;Radar antennas;MIMO;Doppler radar;Sensors;DFRC system;MIMO radar;OTFS waveforms;communication sensing tradeoff},
-  doi={10.1109/ICASSP49660.2025.10888959}}
+  doi={10.1109/ICASSP49660.2025.10888959},
+  abstract={A novel dual-function radar communication (DFRC) system is proposed that can accommodate high mobility scenarios while making efficient use of bandwidth for both communication and sensing. The system comprises a monostatic multiple-input multiple-output (MIMO) radar that transmits orthogonal time frequency space (OTFS) waveforms. Bandwidth efficiency is achieved by making all Doppler-delay (DD) domain bins available for all transmit antennas. While this shared use of DD bins allows for high communication rate, it makes target estimation challenging. A low complexity method is proposed to estimate the radar parameters at the receiver. The proposed system not only exhibits the advantages of other multi-carrier waveforms, but is also more robust to Doppler frequency shifts that arise in high mobility scenarios. Simulation results demonstrate the promise of the proposed approach in 6G system.}}
 
 @inproceedings{wang2024virtualarraydualfunction,
   abbr={JC&S},
@@ -131,7 +140,8 @@
   number={},
   pages={1-6},
   keywords={Time-frequency analysis;MIMO radar;Spaceborne radar;Transmitting antennas;Symbols;Estimation;Radar antennas;Sensors;Arrays;MIMO communication},
-  doi={10.1109/JCS64661.2025.10880655}}
+  doi={10.1109/JCS64661.2025.10880655},
+  abstract={A Multiple-Input Multiple-Output (MIMO) dual-function radar communication (DFRC) system transmitting orthogonal time frequency space (OTFS) waveforms is considered. A key advantage of MIMO radar is its ability to create a virtual array (VA), achieving higher sensing resolution than the physical receive array. In this paper, we propose a novel approach to construct a virtual array for the system under consideration. The transmit antennas can use the Doppler-delay (DD) domain bins in a shared fashion. A number of Time-Frequency (TF) bins, referred to as private bins, are exclusively assigned to specific transmit antennas. The TF signals received on the private bins are orthogonal and thus can be used to synthesize a virtual array, which, combined with coarse knowledge of radar parameters (i.e., angle, range, and velocity), enables high-resolution estimation of those parameters. The introduction of Nₚ private bins necessitates a reduction in DD domain symbols, thereby reducing the data rate of each transmit antenna by Nₚ−1. However, even a small number of private bins is sufficient to achieve significant sensing gains with minimal communication rate loss.}}
 
 @inproceedings{wang2022solving,
   abbr={SenSys},

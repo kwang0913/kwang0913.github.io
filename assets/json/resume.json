@@ -4,7 +4,7 @@
       "name": "Department of ECE, Rutgers University",
       "position": "Research Assistant",
       "url": "https://ece.rutgers.edu/",
-      "startDate": "2021.7",
+      "startDate": "2021.9",
       "endDate": "Current",
       "summary": "Design efficient and effective ISAC MIMO OTFS system.",
       "highlights": [
@@ -16,7 +16,7 @@
       "name": "Department of ECE, Rutgers University",
       "position": "Teaching Assistant",
       "url": "https://ece.rutgers.edu/",
-      "startDate": "2021.7",
+      "startDate": "2021.9",
       "endDate": "Current",
       "summary": "Teaching Probability Theory and Cryptograph."
     }
@@ -27,8 +27,8 @@
       "url": "https://ece.rutgers.edu/",
       "area": "Department of Electrical and Computer Engineering",
       "studyType": "Doctor of Philosophy",
-      "startDate": "2021.7",
-      "endDate": "Current"
+      "startDate": "2021.9",
+      "endDate": "2027.1 (Expected)"
     },
     {
       "institution": "Rutgers University",
@@ -36,7 +36,7 @@
       "area": "Department of Statistics",
       "studyType": "Master of Science, Data Science",
       "startDate": "2017.9",
-      "endDate": "2019.5"
+      "endDate": "2020.1"
     },
     {
       "institution": "Rutgers University",
@@ -57,6 +57,19 @@
       "language": "English",
       "fluency": "Fluent",
       "icon": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "ECE Development and Research Excellence Award",
+      "date": "2025-05",
+      "awarder": "Department of Electrical and Computer Engineering, Rutgers University",
+      "url": "https://ece.rutgers.edu/graduate-academics/ece-development-and-research-excellence-awards"
+    },
+    {
+      "title": "TA of the Semester Award (Fall 2024)",
+      "date": "2025-05",
+      "awarder": "Department of Electrical and Computer Engineering, Rutgers University"
     }
   ]
 }

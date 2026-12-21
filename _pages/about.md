@@ -31,7 +31,7 @@ I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering
 
 My current work explores **generative modeling** with **reinforcement learning** to control programmable wireless surfaces, using physics-informed objectives to shape wireless propagation. I also work on integrated sensing and communication (**ISAC**) using multiple-input multiple-output (**MIMO**) systems and orthogonal time frequency space (**OTFS**) waveforms. This includes virtual-array design, compressed-sensing-based target estimation, and low-overhead channel estimation for high-mobility wireless systems. Another line of my research investigates Wi-Fi sensing under domain shift, combining **representation learning** and **conformal prediction** to address changes in users and environments.
 
-Across these projects, I combine signal processing, statistical inference, and optimization with hands-on machine learning implementation. My work spans theoretical analysis, algorithm design, and reproducible experiments, including training pipelines and large-scale simulations. My research has appeared in IEEE JSAC, IEEE TMC, ACM SenSys, ICASSP, Asilomar, and EUSIPCO.
+Across these projects, I combine signal processing, statistical inference, and optimization with hands-on machine learning implementation. My work spans theoretical analysis, algorithm design, and reproducible experiments, including training pipelines and large-scale simulations. My research has appeared in IEEE JSAC, IEEE TWC, IEEE TMC, ACM SenSys, ICASSP, EUSIPCO, Asilomar, and CAMSAP.
 
 Before my Ph.D., I earned an M.S. in Data Science and a B.A. with a double major in Mathematics and Statistics, both from Rutgers University.
 

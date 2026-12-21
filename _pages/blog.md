@@ -3,6 +3,7 @@ layout: default
 permalink: /blog/
 title: blog
 nav: false
+published: false # template sample; kept for future use
 nav_order: 1
 pagination:
   enabled: true

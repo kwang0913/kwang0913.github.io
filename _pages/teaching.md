@@ -4,6 +4,7 @@ permalink: /teaching/
 title: teaching
 description: Materials for courses you taught. Replace this text with your description.
 nav: false
+published: false # template sample; kept for future use
 nav_order: 6
 ---
 

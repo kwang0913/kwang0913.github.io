@@ -23,8 +23,11 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "news-i-started-my-ph-d-in-the-rutgers-university-ece-department-and-joined-the-group-of-prof-yingying-chen",
-          title: 'I started my Ph.D. in the Rutgers University ECE Department and joined the...',
+        },{id: "news-i-joined-the-group-of-prof-yingying-chen-at-rutgers-university",
+          title: 'I joined the group of Prof. Yingying Chen at Rutgers University.',
+          description: "",
+          section: "News",},{id: "news-i-started-my-ph-d-in-the-rutgers-university-ece-department",
+          title: 'I started my Ph.D. in the Rutgers University ECE Department.',
           description: "",
           section: "News",},{id: "news-our-paper-was-accepted-to-acm-sensys-2022",
           title: 'Our paper was accepted to ACM SenSys 2022.',

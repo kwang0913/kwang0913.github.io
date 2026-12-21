@@ -286,8 +286,14 @@ scholar:
   details_link: Details
 
   query: "@*"
-  group_by: year
-  group_order: descending
+  group_by: type
+  group_order: ascending
+  type_order: [article, patent, inproceedings, misc]
+  type_names:
+    article: Journal Articles
+    patent: Patents
+    inproceedings: Conference Papers
+    misc: Preprints
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid

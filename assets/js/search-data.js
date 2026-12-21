@@ -27,7 +27,7 @@ ninja.data = [{
           title: 'I’m starting my study as a Ph.D. student in the Rutgers University ECE...',
           description: "",
           section: "News",},{id: "news-our-paper-is-accepted-by-acm-sensys-2022",
-          title: 'Our paper is accepted by ACM Sensys 2022.',
+          title: 'Our paper is accepted by ACM SenSys 2022.',
           description: "",
           section: "News",},{id: "news-i-have-been-appointed-as-summer-lecturer-for-undergraduate-probability-theory",
           title: 'I have been appointed as Summer Lecturer for Undergraduate Probability Theory.',
@@ -47,6 +47,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-was-honored-to-receive-the-fall-2024-ta-of-the-semester-award-my-sincere-thanks-to-the-rutgers-ece-department",
           title: 'I was honored to receive the Fall 2024 TA of the Semester Award....',
           description: "",
+          section: "News",},{id: "news-i-was-honored-to-receive-the-2025-ece-development-and-research-excellence-award",
+          title: 'I was honored to receive the 2025 ECE Development and Research Excellence Award....',
+          description: "",
           section: "News",},{id: "news-a-provisional-patent-on-low-overhead-mimo-otfs-channel-estimation-is-filed",
           title: 'A Provisional Patent on Low Overhead MIMO‐OTFS Channel Estimation is filed.',
           description: "",
@@ -62,8 +65,8 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-is-accepted-by-2025-59th-asilomar-conference-on-signals-systems-and-computers-asilomar-2025",
           title: 'Our paper is accepted by 2025 59th Asilomar Conference on Signals, Systems, and...',
           description: "",
-          section: "News",},{id: "news-a-provisional-patent-on-virtual-array-for-dual-function-mimo-radar-communication-systems-using-otfs-waveforms-is-filed",
-          title: 'A Provisional Patent on Virtual Array for Dual Function MIMO Radar Communication Systems...',
+          section: "News",},{id: "news-a-pct-international-patent-application-on-virtual-array-for-dual-function-mimo-radar-communication-systems-using-otfs-waveforms-is-filed",
+          title: 'A PCT international patent application on Virtual Array for Dual Function MIMO Radar...',
           description: "",
           section: "News",},{id: "news-our-paper-is-accepted-by-2025-ieee-international-workshop-on-computational-advances-in-multi-sensor-adaptive-processing-camsap-2025",
           title: 'Our paper is accepted by 2025 IEEE International Workshop on Computational Advances in...',
@@ -71,8 +74,14 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-is-accepted-by-ieee-transactions-on-mobile-computing",
           title: 'Our paper is accepted by IEEE Transactions on Mobile Computing.',
           description: "",
+          section: "News",},{id: "news-our-pct-patent-application-on-virtual-array-for-dual-function-mimo-radar-communication-systems-using-otfs-waveforms-is-published-as-wo-2026-107176-a1",
+          title: 'Our PCT patent application on Virtual Array for Dual Function MIMO Radar Communication...',
+          description: "",
           section: "News",},{id: "news-our-paper-is-accepted-by-2026-ieee-international-conference-on-intelligent-systems-and-interdisciplinary-applications-ieee-isaia-2026-and-is-awarded-the-best-poster",
           title: 'Our paper is accepted by 2026 IEEE International Conference on Intelligent Systems and...',
+          description: "",
+          section: "News",},{id: "news-our-paper-is-accepted-by-ieee-transactions-on-wireless-communications",
+          title: 'Our paper is accepted by IEEE Transactions on Wireless Communications.',
           description: "",
           section: "News",},{
         id: 'social-acm',
@@ -86,7 +95,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6B%61%69%6C%6F%6E%67.%77%61%6E%67@%72%75%74%67%65%72%73.%65%64%75", "_blank");
+          window.open("mailto:%6B%61%69%6C%6F%6E%67.%77%61%6E%67@%6F%75%74%6C%6F%6F%6B.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',

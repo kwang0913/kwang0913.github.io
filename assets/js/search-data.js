@@ -80,7 +80,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-pct-patent-application-on-virtual-array-for-dual-function-mimo-radar-communication-systems-using-otfs-waveforms-was-published-as-wo-2026-107176-a1",
           title: 'Our PCT patent application on Virtual Array for Dual Function MIMO Radar Communication...',
           description: "",
-          section: "News",},{id: "news-our-paper-was-accepted-to-the-2026-ieee-international-conference-on-intelligent-systems-and-interdisciplinary-applications-ieee-isaia-2026-and-received-the-best-poster-award",
+          section: "News",},{id: "news-our-paper-was-accepted-to-the-2026-ieee-international-conference-on-intelligent-systems-and-interdisciplinary-applications-ieee-isaia-2026-and-received-the-best-interactive-poster-paper-award-first-prize",
           title: 'Our paper was accepted to the 2026 IEEE International Conference on Intelligent Systems...',
           description: "",
           section: "News",},{id: "news-our-paper-was-accepted-to-the-ieee-transactions-on-wireless-communications-twc",

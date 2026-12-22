@@ -27,12 +27,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering at Rutgers University](https://www.ece.rutgers.edu/), advised by [Prof. Athina Petropulu](http://eceweb1.rutgers.edu/~cspl/). My research spans wireless signal processing, generative modeling, and statistical inference. I develop algorithms that combine physical models with data-driven learning for wireless communication and sensing.
+I am a Ph.D. candidate in the [Department of Electrical and Computer Engineering at Rutgers University](https://www.ece.rutgers.edu/), advised by [Prof. Athina Petropulu](http://eceweb1.rutgers.edu/~cspl/). I work on machine learning and statistical signal processing for wireless systems, designing algorithms for communication and sensing that pair physical models with learning.
 
-My current work explores **generative modeling** with **reinforcement learning** to control programmable wireless surfaces, using physics-informed objectives to shape wireless propagation. I also work on integrated sensing and communication (**ISAC**) using multiple-input multiple-output (**MIMO**) systems and orthogonal time frequency space (**OTFS**) waveforms. This includes virtual-array design, compressed-sensing-based target estimation, and low-overhead channel estimation for high-mobility wireless systems. Another line of my research investigates Wi-Fi sensing under domain shift, combining **representation learning** and **conformal prediction** to address changes in users and environments.
+My current work uses **generative models** to control programmable wireless surfaces: a flow-matching policy, trained with a physics-informed objective, that shapes how signals propagate. I also work on integrated sensing and communication (**ISAC**) with **MIMO** systems and **OTFS** waveforms, including virtual arrays for higher sensing resolution, compressed-sensing target estimation, and low-overhead channel estimation for high-mobility links. Earlier in my Ph.D., I studied Wi-Fi sensing under domain shift, using **representation learning** and **conformal prediction** to keep models reliable when users and environments change.
 
-Across these projects, I combine signal processing, statistical inference, and optimization with hands-on machine learning implementation. My work spans theoretical analysis, algorithm design, and reproducible experiments, including training pipelines and large-scale simulations. My research has appeared in IEEE JSAC, IEEE TWC, IEEE TMC, ACM SenSys, ICASSP, EUSIPCO, Asilomar, and CAMSAP.
+My projects run from analysis, such as signal models and performance bounds, to the training pipelines and large-scale simulations that test it. This work has appeared in IEEE JSAC, IEEE TWC, IEEE TMC, ACM SenSys, ICASSP, EUSIPCO, Asilomar, and CAMSAP.
 
 Before my Ph.D., I earned an M.S. in Data Science and a B.A. with a double major in Mathematics and Statistics, both from Rutgers University.
 
-Please feel free to reach out to discuss research or potential collaborations!
+Feel free to reach out about research or collaborations.
